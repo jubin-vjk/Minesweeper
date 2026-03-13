@@ -1,0 +1,4 @@
+dist/*
+_pycache_/*
+main.spec
+.env
